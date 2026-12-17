@@ -33,8 +33,10 @@
         <maven.compiler.compilerArgs>--enable-preview</maven.compiler.compilerArgs>
 
         <!-- Versions -->
+        <!-- Source: https://mvnrepository.com/artifact/org.springframework.boot/spring-boot -->
         <spring-boot.version>4.2.0</spring-boot.version>
-        <vaadin.version>25.3.7</vaadin.version>
+        <!-- Source: https://mvnrepository.com/artifact/com.vaadin/vaadin-core -->
+        <vaadin.version>25.4.0</vaadin.version>
     </properties>
 
     <!-- BOMs -->
